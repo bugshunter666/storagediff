@@ -1,5 +1,7 @@
 # storagediff
 
+[![ci](https://github.com/bugshunter666/storagediff/actions/workflows/test.yml/badge.svg)](https://github.com/bugshunter666/storagediff/actions/workflows/test.yml)
+
 Compare the storage layout of two compiled Solidity contracts and flag the changes that corrupt an upgrade.
 
 ```
